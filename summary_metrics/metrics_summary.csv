@@ -1,0 +1,6 @@
+metric,unit,mean,min,max,note
+Packet delivery rate node->gateway,%,100.000,100.000,100.000,frames/(frames+lost)
+Data completeness gateway->cloud,%,86.389,0.278,100.000,samples / expected (10 s period)
+"AI dust forecast error, MAE (15 min)",ug/m3,3.010,0.981,7.586,6772 forecast/actual pairs
+"Naive 'no change' forecast, MAE",ug/m3,1.795,0.854,3.357,baseline to compare with the AI
+Availability (no gap > 60 s),%,92.258,63.472,100.000,"overall 85.93 %, 51 gaps, longest 45.5 min"
